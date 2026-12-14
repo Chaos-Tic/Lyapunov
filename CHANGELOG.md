@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2 — 2026-12-14
+
+- Maintenance release: the libraries Lyapunov is built with are updated
+  (anyhow 1.0.105, clap 4.6.10, serde_json 1.0.156, windows-sys 0.101.0).
+  Nothing changes in how Lyapunov behaves.
+
 ## 0.2.1 — 2026-11-10
 
 - Windows: the installer ships the Visual C++ runtime next to Lyapunov, so it

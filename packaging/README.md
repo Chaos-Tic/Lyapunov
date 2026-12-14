@@ -46,7 +46,7 @@ install, start and removal in clean containers:
 | [COPR `chaostic/lyapunov`](https://copr.fedorainfracloud.org/coprs/chaostic/lyapunov/) | 0.2.0 built for Fedora 43–45, installed and started on Fedora 44 |
 | [AUR `lyapunov`](https://aur.archlinux.org/packages/lyapunov) | 0.2.0 built from the AUR, installed and started on Arch |
 | [Ubuntu PPA](https://launchpad.net/~chaos-tic/+archive/ubuntu/lyapunov) | sources for 24.04, 26.04 and 26.10 accepted; 0.1.0 installed and started from the PPA on Ubuntu 24.04 |
-| [winget](https://github.com/microsoft/winget-pkgs/pull/457224) | manifest for 0.2.0 awaiting Microsoft's review; not yet in the catalog |
+| [winget](https://github.com/microsoft/winget-pkgs/pull/457224) | manifest awaiting Microsoft's review; not yet in the catalog |
 
 Future tags use the configured `AUR_SSH_KEY`, `COPR_WEBHOOK` and
 `PPA_SIGNING_KEY` secrets. `PUBLISH_AUR=true` and `PUBLISH_PPA=true` are set.
