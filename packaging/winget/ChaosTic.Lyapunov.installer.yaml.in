@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.@SCHEMA@.schema.json
+
+PackageIdentifier: ChaosTic.Lyapunov
+PackageVersion: @VERSION@
+InstallerLocale: fr-FR
+MinimumOSVersion: 10.0.17763.0
+InstallerType: inno
+Scope: user
+InstallerSwitches:
+  Custom: /TASKS=""
+ProductCode: '{4A804861-67AA-4B21-BE24-34863CEE97D7}_is1'
+ReleaseDate: @DATE@
+AppsAndFeaturesEntries:
+- ProductCode: '{4A804861-67AA-4B21-BE24-34863CEE97D7}_is1'
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Programs\Lyapunov'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Chaos-Tic/Lyapunov/releases/download/v@VERSION@/Lyapunov-Setup-x64.exe
+  InstallerSha256: @SHA256@
+ManifestType: installer
+ManifestVersion: @SCHEMA@
